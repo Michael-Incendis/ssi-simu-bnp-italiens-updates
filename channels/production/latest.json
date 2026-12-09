@@ -1,10 +1,10 @@
 {
-  "version": "0.2.9",
-  "notes": "SSI SIMU BNP — Italien 0.2.9 : ouverture sur Accueil et contrôle de licence en arrière-plan ; les Cours et Scénarios restent protégés. Installation par compte Windows conservée. Depuis 0.2.8 : mise à jour normale. Depuis 0.2.7 ou une version antérieure : migration administrative préalable, sans effacer les données, puis installation dans la session habituelle. Licence, hors ligne et médias conservés.",
+  "version": "0.2.12",
+  "notes": "SSI SIMU BNP — Italien 0.2.12. Quatre scénarios avec formateur ou en autonomie. Réarmement des deux pupitres avant les portes et les UGIS, retour au menu du SDI pour le détecteur et intervention de l’agent sur le DM 134.",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTamQxYnhaV0lBZXFxS3BxRUJLcndWdjBtS3RoaVpwSHZtMjFpUXlSZTJGczhlQ0lqbG9pTmM0TU9nMERkTk8rc29Ec3A2WG9JOEtYVk80NE0zaTVTSXZqam56ak5UQ3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDY2NzkxCWZpbGU6c3NpLXNpbXUtYm5wLWl0YWxpZW4tcHJvZHVjdGlvbl8wLjIuOV94NjQtc2V0dXAuZXhlCktuVDhSdktGdDZJeC9CbjNqTk56am5oZ1ViMjl6TVd4NEs2emNVWE5BR2M5dlhYTGx2WDhNVjdEUTNKRWNZSFpqM3hySVZOYVBDTUFWM3A5ZXFhckF3PT0K",
-      "url": "https://github.com/Michael-Incendis/ssi-simu-bnp-italiens-updates/releases/download/production-v0.2.9/ssi-simu-bnp-italien-production_0.2.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTamQxYnhaV0lBZXEzZXhvLzI0M0RlV3VnN3pKQ3ZPWUtFMHFZZDlwTnFWYUN4NC9LQnVQYUpvRnNYc0FXeGtYNHcrUVlUM3hTRU40UFRzVzhFTzJ5ajBKNDVTWWc5ZkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEwNTMxCWZpbGU6c3NpLXNpbXUtYm5wLWl0YWxpZW4tcHJvZHVjdGlvbl8wLjIuMTJfeDY0LXNldHVwLmV4ZQpxMlRVTVBSSkE2dEtaWDN6MzlvQUNvRXNidTFuMVBhYzVKc29PeVYrclFpR1FGRXB3ZmNkZ2ZaYmFldWY5NjFRcG1YWXMvVWFUN0h2K2t4MzJXQnFEdz09Cg==",
+      "url": "https://github.com/Michael-Incendis/ssi-simu-bnp-italiens-updates/releases/download/production-v0.2.12/ssi-simu-bnp-italien-production_0.2.12_x64-setup.exe"
     }
   }
 }
