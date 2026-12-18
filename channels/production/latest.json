@@ -1,10 +1,10 @@
 {
-  "version": "0.2.13",
-  "notes": "SSI SIMU BNP — Italien 0.2.13. Les consignes des quatre scénarios distinguent le SDI du CMSI. Dans « Détecteur HS », l’aide au pupitre et les actions attendues précisent le passage par F9 « Exploiter » pour mettre le détecteur hors service.",
+  "version": "0.2.14",
+  "notes": "SSI SIMU BNP — Italien 0.2.14. Dans Administration → Mises à jour, deux boutons permettent de rechercher une version puis de la télécharger et de lancer son installation après vérification. La recherche reste manuelle. Les confirmations Windows restent applicables.",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTamQxYnhaV0lBZXFSayt3RFBtTXowNUUyTzhlREtYYWpKNUlkR3MrZy9ZWTB2VkZCN1ZpN0JyT3h2S1YyaEV5T2F1MEZsT3NZUnk1NkhuczFYa1JoMTVDNlR1UHRsdEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU4OTA2CWZpbGU6c3NpLXNpbXUtYm5wLWl0YWxpZW4tcHJvZHVjdGlvbl8wLjIuMTNfeDY0LXNldHVwLmV4ZQp6NXB6bGhuZlZvQ2NDVEc0cXNoSi9JRGdxWVZaanlnT0pBTlhSU0RJdEFPelc5ejlOMVVSazZJOGNadDVTemhMclkwd2JPUWNQTmwvMFlueFg0bFBBQT09Cg==",
-      "url": "https://github.com/Michael-Incendis/ssi-simu-bnp-italiens-updates/releases/download/production-v0.2.13/ssi-simu-bnp-italien-production_0.2.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTamQxYnhaV0lBZXBBQjExZUpUTXFjL0dTZC93N1VwbTA2L3lQNUQyaDZsZWoxaVhIbjVaaTdBMHhCTFlXdWR6a1hJTS80L0luZzZrM1pocW1pQWttRWMvd21seVJnRmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI2NzE0CWZpbGU6c3NpLXNpbXUtYm5wLWl0YWxpZW4tcHJvZHVjdGlvbl8wLjIuMTRfeDY0LXNldHVwLmV4ZQphNHNzN2ZvQ1FDeE8wV0ljYUdjdEdMaHhRUWhhZWNmUDU0S3dDUzhIdW1Ub08xemcxWGZ4NWI2aS9yVmNibTYvd1hYVnI4TGtCQm11SlRhakliSnlCQT09Cg==",
+      "url": "https://github.com/Michael-Incendis/ssi-simu-bnp-italiens-updates/releases/download/production-v0.2.14/ssi-simu-bnp-italien-production_0.2.14_x64-setup.exe"
     }
   }
 }
